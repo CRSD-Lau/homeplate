@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Update the ESLint dependency tree to patched `minimatch` and `cross-spawn` releases. No database migration is required.
+
 - Update Next.js and its ESLint configuration to 16.4.3, Zod to the patched 4.6 line, and Vitest to the patched 4.1 line.
 - Refresh vulnerable image processing, source-map, brace-expansion, Vite and esbuild dependencies in the reproducible pnpm lockfile.
 - Preserve the existing application behavior and database schema; this dependency update requires no new migration or account seeding.
