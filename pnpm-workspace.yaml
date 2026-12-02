@@ -4,6 +4,7 @@ ignoredBuiltDependencies:
 
 # Keep transitive security fixes pinned while their parents retain older ranges.
 overrides:
+  'cross-spawn@>=7.0.0 <7.1.0': 7.1.0
   next>sharp: 0.35.5
   'postcss@<8.5.23': 8.5.28
   'brace-expansion@>=1.0.0 <1.1.21': 1.1.21
